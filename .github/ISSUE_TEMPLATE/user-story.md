@@ -3,20 +3,24 @@ name: User Story
 about: Create a user story for the product backlog
 title: "[User Story]: "
 labels: enhancement
-assignees: ''
+assignees: sayed4049oi
 ---
 
-**As a** [type of user]  
-**I want** [an action or feature]  
-**So that** [a benefit or value]
+**As a** [role/user]  
+**I want** [feature/goal]  
+**So that** [business value/reason]
+
+### Details and Assumptions
+* [Document what you know]
 
 ### Acceptance Criteria
-- [ ] Criterion 1
-- [ ] Criterion 2
-- [ ] Criterion 3
+```gherkin
+Given [some context]
+When [certain action is taken]
+Then [the outcome of action is observed]
+```
 
 ### Definition of Done
 - [ ] Code reviewed and merged
 - [ ] Unit tests passed
-- [ ] Documentation updated
-
+- [ ] Deployed and verified
